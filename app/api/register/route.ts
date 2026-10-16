@@ -15,7 +15,7 @@ const ENDPOINT =
   process.env.REGISTER_ENDPOINT ??
   "https://quantryxtech.com/homeMailAction.php";
 
-const OFFER_NAME = "QuantumprimeProfi-Site";
+const OFFER_NAME = "QuantumPrimeProfit-Site";
 
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
