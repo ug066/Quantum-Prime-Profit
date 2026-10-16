@@ -2,25 +2,72 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #18181d;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-montserrat);
+  --font-mono: var(--font-montserrat);
+
+  /* Ink scale — headings & dark sections */
+  --color-ink-900: #18181d;
+  --color-ink-700: #2c2c33;
+  --color-ink-500: #58595b;
+  --color-ink-400: #909193;
+
+  /* Surfaces */
+  --color-mist: #ebedee;
+  --color-line: #e2e2e2;
+
+  /* Brand gold scale (matches site logo — primary #e4c122) */
+  --color-brand-300: #f2dd7a;
+  --color-brand-400: #ead25c;
+  --color-brand-500: #e4c122;
+  --color-brand-600: #c2a41a;
+  --color-brand-700: #9c8314;
+
+  /* Accents */
+  --color-pink-500: #db4b68;
+  --color-mint-300: #8bf583;
+  --color-mint-500: #12b878;
+  --color-sun-500: #e0d615;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Static gold-tinted backdrop for the dark hero */
+.hero-tint {
+  background:
+    radial-gradient(ellipse 60% 55% at 85% 8%, rgba(228, 193, 34, 0.25), transparent 65%),
+    radial-gradient(ellipse 45% 40% at 8% 90%, rgba(228, 193, 34, 0.08), transparent 60%),
+    #18181d;
+}
+
+/* Tighter vertical rhythm below the heroes on mobile & tablet only.
+   Desktop (lg+) keeps the original section padding. */
+@media (max-width: 1023.98px) {
+  .py-20 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .py-16 {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  .pt-16 {
+    padding-top: 2.5rem;
+  }
+  .pb-20 {
+    padding-bottom: 3rem;
+  }
 }
