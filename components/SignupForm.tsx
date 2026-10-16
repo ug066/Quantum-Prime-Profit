@@ -147,8 +147,19 @@ export default function SignupForm() {
     const digits = form.phone.replace(/\D/g, "");
     if (!form.phone.trim()) {
       next.phone = "Phone number is required.";
-    } else if (!country.digits.includes(digits.length)) {
-      next.phone = `${country.name} numbers need ${formatDigits(country.digits)} — ${digits.length} entered.`;
+    } else {
+      // Worldwide-friendly validation: accept national numbers with or
+      // without the leading trunk "0" (e.g. "0312 3456789" or "3123456789").
+      // The server strips leading zeros before forwarding the lead.
+      const accepted = new Set<number>();
+      country.digits.forEach((d) => {
+        accepted.add(d);
+        accepted.add(d - 1);
+      });
+      if (!accepted.has(digits.length)) {
+        const lengths = [...accepted].sort((a, b) => a - b);
+        next.phone = `${country.name} numbers need ${formatDigits(lengths)} — ${digits.length} entered.`;
+      }
     }
     if (!form.agree) {
       next.agree = "You must agree to the Privacy Policy and Terms & Conditions to continue.";
