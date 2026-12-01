@@ -185,6 +185,7 @@ export default function SignupForm() {
           email: form.email,
           phone: form.phone,
           dial: country.dial,
+          offerWebsite: window.location.href,
         }),
       });
       const data = await res.json();

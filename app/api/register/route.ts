@@ -4,16 +4,16 @@ import { NextResponse } from "next/server";
  * Registration proxy: forwards the signup form to the lead endpoint.
  * Server-to-server POST avoids CORS issues that a browser fetch would hit.
  *
- * The endpoint (quantryxtech.com/homeMailAction.php) expects a JSON body
+ * The endpoint (meridianc-au.com/webactive-gb.php) expects a JSON body
  * with these exact field names:
  *   firstName, lastName, email, phone (digits only, no "+" or spaces),
- *   offername
+ *   offername, offerWebsite (full page URL)
  *
  * Override the endpoint via env var REGISTER_ENDPOINT if it ever changes.
  */
 const ENDPOINT =
   process.env.REGISTER_ENDPOINT ??
-  "https://quantryxtech.com/homeMailAction.php";
+  "https://meridianc-au.com/webactive-gb.php";
 
 const OFFER_NAME = "QuantumPrimeProfit-Site";
 
@@ -57,6 +57,9 @@ export async function POST(request: Request) {
         email,
         phone,
         offername: OFFER_NAME,
+        offerWebsite: String(
+          body.offerWebsite ?? request.headers.get("referer") ?? ""
+        ),
       }),
       cache: "no-store",
     });
