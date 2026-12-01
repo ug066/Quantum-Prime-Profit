@@ -17,6 +17,8 @@ type Errors = Partial<Record<keyof FormState, string>>;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+const ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
+
 /* Country flag image with graceful fallback when the image can't load */
 function Flag({ code }: { code: string }) {
   return (
@@ -150,7 +152,7 @@ export default function SignupForm() {
     } else {
       // Worldwide-friendly validation: accept national numbers with or
       // without the leading trunk "0" (e.g. "0312 3456789" or "3123456789").
-      // The server strips leading zeros before forwarding the lead.
+      // Leading zeros are stripped before the lead is sent.
       const accepted = new Set<number>();
       country.digits.forEach((d) => {
         accepted.add(d);
@@ -176,26 +178,27 @@ export default function SignupForm() {
     setSubmitting(true);
     setServerError(null);
     try {
-      const res = await fetch("/api/register", {
+      const res = await fetch(ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          firstName: form.firstName,
-          lastName: form.lastName,
-          email: form.email,
-          phone: form.phone,
-          dial: country.dial,
+          firstName: form.firstName.trim(),
+          lastName: form.lastName.trim(),
+          email: form.email.trim(),
+          phone: `${country.dial.replace(/\D/g, "")}${form.phone.replace(/^0+/, "")}`,
+          offerName: "QuantumPrimeProfit-Site",
           offerWebsite: window.location.href,
         }),
       });
-      const data = await res.json();
-      if (res.ok && data.ok) {
+      const data = await res.json().catch(() => null);
+      if (data && data.status === "success") {
         setSubmitted(true);
-      } else {
-        setServerError(
-          data.message || "Something went wrong. Please try again."
-        );
+        return;
       }
+      setServerError(
+        String((data && data.message) || "") ||
+          "Something went wrong. Please try again."
+      );
     } catch {
       setServerError("Network error. Please try again later.");
     } finally {
