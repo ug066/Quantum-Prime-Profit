@@ -54,7 +54,7 @@ export default function Faq() {
               className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
               aria-expanded={isOpen}
             >
-              <span className={`flex-1 text-sm font-semibold sm:text-base ${isOpen ? "text-brand-700" : "text-ink-900"}`}>
+              <span className={`flex-1 text-sm font-semibold sm:text-base ${isOpen ? "text-brand-800" : "text-ink-900"}`}>
                 {item.q}
               </span>
               <ChevronDownIcon

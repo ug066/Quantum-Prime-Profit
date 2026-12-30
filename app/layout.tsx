@@ -79,11 +79,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {/* Google tag (gtag.js) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-5S10VG34MT"
-        />
+        {/* Google tag (gtag.js) — config runs immediately, library loads on idle
+            so it does not block main-thread work during page load */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
@@ -91,6 +88,11 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 
 gtag('config', 'G-5S10VG34MT');`,
+          }}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5S10VG34MT';var load=function(){document.head.appendChild(s);};if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:4000});}else{setTimeout(load,4000);}})();`,
           }}
         />
       </head>

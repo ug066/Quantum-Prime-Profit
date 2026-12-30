@@ -432,23 +432,23 @@ function TopTraders() {
       name: "Marcus D.",
       change: "+15.14%",
       risk: 5,
-      riskClass: "border-sun-500 text-sun-500",
+      riskClass: "border-sun-800 text-sun-800",
     },
     {
       initials: "AK",
-      avatar: "bg-pink-500 text-white",
+      avatar: "bg-pink-700 text-white",
       name: "Alina K.",
       change: "+3.85%",
       risk: 3,
-      riskClass: "border-mint-300 text-mint-300",
+      riskClass: "border-mint-700 text-mint-700",
     },
     {
       initials: "LB",
-      avatar: "bg-mint-500 text-white",
+      avatar: "bg-mint-700 text-white",
       name: "Leo B.",
       change: "-1.87%",
       risk: 5,
-      riskClass: "border-mint-500 text-mint-500",
+      riskClass: "border-mint-700 text-mint-700",
     },
   ];
 
@@ -483,10 +483,10 @@ function TopTraders() {
                   <div className="grid flex-1 grid-cols-[1.75fr_1fr] gap-x-2.5 gap-y-4 px-2.5 py-1.5">
                     <div className="min-w-0">
                       <p className="truncate text-base font-medium text-ink-900">{t.name}</p>
-                      <p className="mt-1 text-[30px] font-semibold leading-[38px] text-brand-600">
+                      <p className="mt-1 text-[30px] font-semibold leading-[38px] text-brand-800">
                         {t.change}
                       </p>
-                      <p className="text-sm text-pink-500">Past 7 Days</p>
+                      <p className="text-sm text-pink-700">Past 7 Days</p>
                     </div>
                     <div className="flex flex-col items-center justify-center border-l border-dashed border-ink-500 px-2.5">
                       <span
@@ -494,7 +494,7 @@ function TopTraders() {
                       >
                         {t.risk}
                       </span>
-                      <span className="mt-2.5 text-sm font-medium text-ink-400">RISK</span>
+                      <span className="mt-2.5 text-sm font-medium text-ink-500">RISK</span>
                     </div>
                   </div>
                 </div>
@@ -505,7 +505,7 @@ function TopTraders() {
               href="/features"
               className="mt-5 inline-flex h-12 items-center justify-center rounded-md border-2 border-ink-900 bg-ink-900 px-8 text-sm font-medium text-white"
             >
-              Learn More
+              See All Features
             </Link>
           </div>
 
@@ -524,9 +524,9 @@ function TopTraders() {
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="truncate text-xs font-medium text-ink-900">{t.name}</p>
-                      <p className="text-[10px] text-ink-400">Past 7 Days</p>
+                      <p className="text-[10px] text-ink-500">Past 7 Days</p>
                     </div>
-                    <p className="text-xs font-bold text-brand-600">{t.change}</p>
+                    <p className="text-xs font-bold text-brand-800">{t.change}</p>
                   </div>
                 ))}
               </div>
@@ -560,14 +560,14 @@ function TradeSection() {
             <div className="mt-3 space-y-2.5">
               {markets.map((m) => (
                 <div key={m.name} className="flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-500/10 text-[11px] font-bold text-brand-600">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-500/10 text-[11px] font-bold text-brand-800">
                     {m.sym}
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-xs font-medium text-ink-900">{m.name}</p>
-                    <p className="text-[10px] text-ink-400">{m.sub}</p>
+                    <p className="text-[10px] text-ink-500">{m.sub}</p>
                   </div>
-                  <p className={`text-xs font-bold ${m.up ? "text-mint-500" : "text-pink-500"}`}>
+                  <p className={`text-xs font-bold ${m.up ? "text-mint-700" : "text-pink-700"}`}>
                     {m.change}
                   </p>
                 </div>
@@ -591,7 +591,7 @@ function TradeSection() {
             href="/features"
             className="mt-5 inline-flex h-12 items-center justify-center rounded-md border-2 border-ink-900 bg-ink-900 px-8 text-sm font-medium text-white"
           >
-            Learn More
+            Explore Trading Tools
           </Link>
         </div>
       </div>
@@ -628,7 +628,7 @@ function EarnSection() {
             href="/how-it-works"
             className="mt-5 inline-flex h-12 items-center justify-center rounded-md border-2 border-ink-900 bg-ink-900 px-8 text-sm font-medium text-white"
           >
-            Learn More
+            See How It Works
           </Link>
         </div>
 
@@ -645,9 +645,9 @@ function EarnSection() {
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-xs font-medium text-ink-900">{title}</p>
-                    <p className="text-[10px] text-ink-400">{sub}</p>
+                    <p className="text-[10px] text-ink-500">{sub}</p>
                   </div>
-                  <p className={`text-xs font-bold ${up ? "text-mint-500" : "text-pink-500"}`}>
+                  <p className={`text-xs font-bold ${up ? "text-mint-700" : "text-pink-700"}`}>
                     {value}
                   </p>
                 </div>

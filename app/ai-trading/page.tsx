@@ -229,7 +229,7 @@ export default function AiTradingPage() {
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="rounded-lg border border-line bg-white p-8">
             <h2 className="text-2xl font-bold text-ink-900">Is AI Trading Right For You?</h2>
-            <h3 className="mt-6 font-semibold text-mint-500">It Might Suit You If</h3>
+            <h3 className="mt-6 font-semibold text-mint-700">It Might Suit You If</h3>
             <ul className="mt-4 space-y-3">
               {[
                 "You like doing your own research before you act",
@@ -246,7 +246,7 @@ export default function AiTradingPage() {
           </div>
           <div className="rounded-lg border border-line bg-white p-8">
             <h2 className="text-2xl font-bold text-ink-900">&nbsp;</h2>
-            <h3 className="mt-6 font-semibold text-pink-500">It Might Not Suit You If</h3>
+            <h3 className="mt-6 font-semibold text-pink-700">It Might Not Suit You If</h3>
             <ul className="mt-4 space-y-3">
               {[
                 "You expect guaranteed returns",

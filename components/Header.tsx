@@ -56,8 +56,8 @@ export default function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={link.href === "/" && pathname === "/" ? scrollToTop : undefined}
-                className={`text-[13px] font-medium hover:text-brand-700 lg:text-sm ${
-                  isActive ? "text-brand-700" : "text-ink-500"
+                className={`inline-block py-2 text-[13px] font-medium hover:text-brand-800 lg:text-sm ${
+                  isActive ? "text-brand-800" : "text-ink-500"
                 }`}
               >
                 {link.label}
@@ -92,8 +92,8 @@ export default function Header() {
                     setMenuOpen(false);
                     if (pathname === "/" && link.href === "/") scrollToTop();
                   }}
-                  className={`rounded-md px-3 py-2.5 text-sm font-medium hover:bg-mist hover:text-brand-600 ${
-                    isActive ? "text-brand-700" : "text-ink-900"
+                  className={`rounded-md px-3 py-2.5 text-sm font-medium hover:bg-mist hover:text-brand-800 ${
+                    isActive ? "text-brand-800" : "text-ink-900"
                   }`}
                 >
                   {link.label}

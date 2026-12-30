@@ -16,14 +16,14 @@ export function PageHero({
   return (
     <section className="border-b border-line bg-white">
       <div className="mx-auto max-w-7xl px-4 py-12 text-center sm:px-6 lg:px-8 lg:py-16">
-        <nav className="text-xs font-medium text-ink-400" aria-label="Breadcrumb">
-          <Link href="/" className="hover:text-brand-700">
+        <nav className="text-xs font-medium text-ink-500" aria-label="Breadcrumb">
+          <Link href="/" className="inline-block py-1.5 hover:text-brand-800">
             Home
           </Link>
           <span className="mx-2">›</span>
-          <span className="text-brand-700">{crumb}</span>
+          <span className="text-brand-800">{crumb}</span>
         </nav>
-        <p className="mt-6 text-xs font-bold uppercase tracking-[0.22em] text-brand-700">
+        <p className="mt-6 text-xs font-bold uppercase tracking-[0.22em] text-brand-800">
           {eyebrow}
         </p>
         <h1 className="mx-auto mt-3 max-w-3xl text-3xl font-bold leading-tight tracking-tight text-ink-900 sm:text-5xl">
@@ -47,7 +47,7 @@ export function SectionHeading({
 }) {
   return (
     <div className="mx-auto max-w-2xl text-center">
-      <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-700">{eyebrow}</p>
+      <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-800">{eyebrow}</p>
       <h2 className="mt-3 text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
       {sub && <p className="mt-4 leading-relaxed text-ink-500">{sub}</p>}
     </div>

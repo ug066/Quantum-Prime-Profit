@@ -254,7 +254,7 @@ export default function ReviewPage() {
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="rounded-lg border border-line bg-white p-8">
             <h2 className="text-2xl font-bold text-ink-900">Pros And Considerations</h2>
-            <h3 className="mt-6 font-semibold text-mint-500">Pros</h3>
+            <h3 className="mt-6 font-semibold text-mint-700">Pros</h3>
             <ul className="mt-4 space-y-3">
               {[
                 "Clear, plain language insights",
@@ -272,7 +272,7 @@ export default function ReviewPage() {
           </div>
           <div className="rounded-lg border border-line bg-white p-8">
             <h2 className="text-2xl font-bold text-ink-900">&nbsp;</h2>
-            <h3 className="mt-6 font-semibold text-pink-500">Considerations</h3>
+            <h3 className="mt-6 font-semibold text-pink-700">Considerations</h3>
             <ul className="mt-4 space-y-3">
               {[
                 "No guaranteed returns",

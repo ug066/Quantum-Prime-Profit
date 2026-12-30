@@ -120,7 +120,7 @@ export default function FeaturesPage() {
                 </div>
               </div>
               <div className="mt-6 rounded-lg border border-line bg-white p-5">
-                <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-brand-700">
+                <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-brand-800">
                   Why It Helps
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink-500">{why}</p>

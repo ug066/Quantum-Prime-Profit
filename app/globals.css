@@ -27,12 +27,17 @@
   --color-brand-500: #e4c122;
   --color-brand-600: #c2a41a;
   --color-brand-700: #9c8314;
+  /* Accessible text-on-light shades (≥4.5:1 contrast on white) */
+  --color-brand-800: #7a6510;
 
   /* Accents */
   --color-pink-500: #db4b68;
+  --color-pink-700: #c13a54;
   --color-mint-300: #8bf583;
   --color-mint-500: #12b878;
+  --color-mint-700: #08804f;
   --color-sun-500: #e0d615;
+  --color-sun-800: #7a7006;
 }
 
 html {

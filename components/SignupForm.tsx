@@ -24,7 +24,7 @@ function Flag({ code }: { code: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={`https://flagcdn.com/w20/${code}.png`}
+      src={`https://flagcdn.com/w40/${code}.png`}
       alt=""
       className="h-3.5 w-5 shrink-0 rounded-[2px] object-cover"
       loading="lazy"
@@ -234,7 +234,7 @@ export default function SignupForm() {
         <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-brand-500/10 text-brand-600">
           <CheckIcon className="h-7 w-7" />
         </div>
-        <h3 className="text-xl font-semibold text-ink-900">Registration received!</h3>
+        <h2 className="text-xl font-semibold text-ink-900">Registration received!</h2>
         <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-ink-500">
           Thank you, {form.firstName}. Our team will contact you shortly to complete your
           Quantum Prime Profit account setup.
@@ -245,9 +245,9 @@ export default function SignupForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="rounded-lg border border-line bg-white px-6 pb-4 pt-6 shadow-xl shadow-ink-900/10 sm:px-8 sm:pb-5 sm:pt-8">
-      <h3 className="text-center text-xl font-semibold text-ink-900">
+      <h2 className="text-center text-xl font-semibold text-ink-900">
         Create Your Free Account
-      </h3>
+      </h2>
       <p className="mt-1 text-center text-sm text-ink-500">
         Register now and start trading with Quantum Prime Profit
       </p>
@@ -268,7 +268,7 @@ export default function SignupForm() {
               onChange={(e) => update("firstName", e.target.value)}
               className={inputClass(!!errors.firstName)}
             />
-            {errors.firstName && <p className="mt-1 text-xs text-pink-500">{errors.firstName}</p>}
+            {errors.firstName && <p className="mt-1 text-xs text-pink-700">{errors.firstName}</p>}
           </div>
           <div>
             <label htmlFor="lastName" className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-500">
@@ -283,7 +283,7 @@ export default function SignupForm() {
               onChange={(e) => update("lastName", e.target.value)}
               className={inputClass(!!errors.lastName)}
             />
-            {errors.lastName && <p className="mt-1 text-xs text-pink-500">{errors.lastName}</p>}
+            {errors.lastName && <p className="mt-1 text-xs text-pink-700">{errors.lastName}</p>}
           </div>
         </div>
 
@@ -301,7 +301,7 @@ export default function SignupForm() {
             onChange={(e) => update("email", e.target.value)}
             className={inputClass(!!errors.email)}
           />
-          {errors.email && <p className="mt-1 text-xs text-pink-500">{errors.email}</p>}
+          {errors.email && <p className="mt-1 text-xs text-pink-700">{errors.email}</p>}
         </div>
 
         {/* Phone — full width with country selector */}
@@ -381,17 +381,17 @@ export default function SignupForm() {
                         }}
                         onClick={() => selectCountry(c)}
                         className={`flex w-full items-center gap-3 px-3 py-2 text-left text-sm hover:bg-mist ${
-                          c.code === country.code ? "text-brand-700" : "text-ink-900"
+                          c.code === country.code ? "text-brand-800" : "text-ink-900"
                         }`}
                       >
                         <Flag code={c.code} />
                         <span className="flex-1 truncate">{c.name}</span>
-                        <span className="text-ink-400">{c.dial}</span>
+                        <span className="text-ink-500">{c.dial}</span>
                       </button>
                     </li>
                   ))}
                   {filtered.length === 0 && (
-                    <li className="px-3 py-3 text-sm text-ink-400">
+                    <li className="px-3 py-3 text-sm text-ink-500">
                       No country found for &ldquo;{search}&rdquo;
                     </li>
                   )}
@@ -399,7 +399,7 @@ export default function SignupForm() {
               </div>
             )}
           </div>
-          {errors.phone && <p className="mt-1 text-xs text-pink-500">{errors.phone}</p>}
+          {errors.phone && <p className="mt-1 text-xs text-pink-700">{errors.phone}</p>}
         </div>
       </div>
 
@@ -411,7 +411,7 @@ export default function SignupForm() {
         {submitting ? "Creating Account…" : "Create Account"}
       </button>
       {serverError && (
-        <p className="mt-3 rounded-md border border-pink-500/40 bg-pink-500/10 px-4 py-2.5 text-center text-xs text-pink-500">
+        <p className="mt-3 rounded-md border border-pink-500/40 bg-pink-500/10 px-4 py-2.5 text-center text-xs text-pink-700">
           {serverError}
         </p>
       )}
@@ -434,7 +434,7 @@ export default function SignupForm() {
           <Link href="/terms-and-conditions" className="text-ink-700 underline hover:text-brand-700">Terms &amp; Conditions</Link>.
         </span>
       </label>
-      {errors.agree && <p className="mt-1.5 text-xs text-pink-500">{errors.agree}</p>}
+      {errors.agree && <p className="mt-1.5 text-xs text-pink-700">{errors.agree}</p>}
     </form>
   );
 }

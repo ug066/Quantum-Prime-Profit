@@ -46,7 +46,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/60 hover:text-brand-500"
+                    className="inline-block py-1.5 text-sm text-white/60 hover:text-brand-500"
                   >
                     {link.label}
                   </Link>
@@ -65,7 +65,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/60 hover:text-brand-500"
+                    className="inline-block py-1.5 text-sm text-white/60 hover:text-brand-500"
                   >
                     {link.label}
                   </Link>
@@ -95,7 +95,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 flex items-center justify-center border-t border-white/10 pt-6">
-          <p className="text-xs text-white/40">
+          <p className="text-xs text-white/60">
             © 2026 Quantum Prime Profit. All rights reserved.
           </p>
         </div>

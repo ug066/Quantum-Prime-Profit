@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
-          <p className="text-sm text-ink-400">Last updated: October 2026</p>
+          <p className="text-sm text-ink-500">Last updated: October 2026</p>
 
           <Block title="1. Who We Are">
             <p>
@@ -120,7 +120,7 @@ export default function PrivacyPolicyPage() {
           <Block title="11. Contact Us">
             <p>
               If you have any questions about this policy, please reach out through{" "}
-              <Link href="/contact" className="text-brand-700 underline hover:text-brand-600">
+              <Link href="/contact" className="text-brand-800 underline hover:text-brand-700">
                 our contact page
               </Link>
               .

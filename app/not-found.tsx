@@ -13,7 +13,7 @@ export default function NotFound() {
         className="h-10 w-auto"
       />
 
-      <p className="mt-10 text-8xl font-bold text-brand-600 sm:text-9xl">404</p>
+      <p className="mt-10 text-8xl font-bold text-brand-800 sm:text-9xl">404</p>
       <h1 className="mt-4 text-2xl font-bold text-ink-900 sm:text-3xl">
         Page Not Found
       </h1>
@@ -38,7 +38,7 @@ export default function NotFound() {
         </Link>
       </div>
 
-      <p className="mt-10 text-xs text-ink-400">quantum-primeprofit.net</p>
+      <p className="mt-10 text-xs text-ink-500">quantum-primeprofit.net</p>
     </div>
   );
 }
