@@ -92,7 +92,7 @@ gtag('config', 'G-5S10VG34MT');`,
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5S10VG34MT';var load=function(){document.head.appendChild(s);};if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:4000});}else{setTimeout(load,4000);}})();`,
+            __html: `(function(){var loaded=false;var load=function(){if(loaded)return;loaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5S10VG34MT';document.head.appendChild(s);};['scroll','click','touchstart','keydown','pointerdown'].forEach(function(ev){window.addEventListener(ev,load,{passive:true,once:true});});setTimeout(load,15000);})();`,
           }}
         />
       </head>

@@ -3,7 +3,17 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CheckIcon, ChevronDownIcon } from "./icons";
-import { COUNTRIES, type Country } from "@/lib/countries";
+import type { Country } from "@/lib/countries";
+
+/* Minimal inline GB entry so the form can hydrate without the full list.
+   The full country list is lazy-loaded when the dropdown opens. */
+const GB_COUNTRY: Country = {
+  code: "gb",
+  name: "United Kingdom",
+  dial: "+44",
+  digits: [7, 8, 9, 10, 11],
+  sample: "07123 456789",
+};
 
 type FormState = {
   firstName: string;
@@ -68,9 +78,9 @@ export default function SignupForm() {
   const [serverError, setServerError] = useState<string | null>(null);
 
   // Phone country selector (UK selected by default)
-  const [country, setCountry] = useState<Country>(
-    () => COUNTRIES.find((c) => c.code === "gb") ?? COUNTRIES[0]
-  );
+  const [country, setCountry] = useState<Country>(GB_COUNTRY);
+  // Full country list — lazy-loaded to keep the initial bundle small
+  const [countries, setCountries] = useState<Country[] | null>(null);
   const [countryOpen, setCountryOpen] = useState(false);
   const [search, setSearch] = useState("");
   const phoneRef = useRef<HTMLDivElement>(null);
@@ -86,20 +96,26 @@ export default function SignupForm() {
     return () => document.removeEventListener("mousedown", onClick);
   }, []);
 
-  // Detect the visitor's country by IP and pre-select its dial code + flag
+  // Detect the visitor's country by IP and pre-select its dial code + flag.
+  // Runs during idle time so it never competes with page load work.
   useEffect(() => {
     let cancelled = false;
-
-    function applyCountryCode(code: string | undefined) {
-      if (!cancelled && typeof code === "string" && code.length === 2) {
-        const match = COUNTRIES.find(
-          (c) => c.code === code.toLowerCase() || c.code === code.toUpperCase()
-        );
-        if (match) setCountry(match);
-      }
-    }
+    let idleId: number | undefined;
 
     async function detect() {
+      const { COUNTRIES } = await import("@/lib/countries");
+      if (cancelled) return;
+      setCountries(COUNTRIES);
+
+      function applyCountryCode(code: string | undefined) {
+        if (!cancelled && typeof code === "string" && code.length === 2) {
+          const match = COUNTRIES.find(
+            (c) => c.code === code.toLowerCase() || c.code === code.toUpperCase()
+          );
+          if (match) setCountry(match);
+        }
+      }
+
       try {
         const res = await fetch("https://ipwho.is/", { cache: "no-store" });
         const data = await res.json();
@@ -116,9 +132,24 @@ export default function SignupForm() {
       }
     }
 
-    detect();
+    const start = () => {
+      idleId = undefined;
+      detect();
+    };
+    const hasIdleCallback =
+      typeof window !== "undefined" && "requestIdleCallback" in window;
+    if (hasIdleCallback) {
+      idleId = window.requestIdleCallback(start, { timeout: 4000 });
+    } else {
+      idleId = window.setTimeout(start, 4000);
+    }
+
     return () => {
       cancelled = true;
+      if (idleId !== undefined) {
+        if (hasIdleCallback) window.cancelIdleCallback(idleId);
+        else window.clearTimeout(idleId);
+      }
     };
   }, []);
 
@@ -215,7 +246,7 @@ export default function SignupForm() {
       hasError ? "border-pink-500" : "border-line"
     }`;
 
-  const filtered = COUNTRIES.filter((c) => {
+  const filtered = (countries ?? []).filter((c) => {
     const q = search.trim().toLowerCase();
     if (!q) return true;
     // Only match the dial code when the query actually contains digits/+,
@@ -316,6 +347,9 @@ export default function SignupForm() {
                 onClick={() => {
                   setCountryOpen((v) => !v);
                   setSearch("");
+                  if (!countries) {
+                    import("@/lib/countries").then((m) => setCountries(m.COUNTRIES));
+                  }
                 }}
                 className={`flex shrink-0 items-center gap-2 rounded-l-md border border-r-0 bg-white px-3 py-3 text-sm text-ink-900 hover:bg-mist focus:border-brand-700 ${
                   errors.phone ? "border-pink-500" : "border-line"
@@ -366,7 +400,10 @@ export default function SignupForm() {
                   />
                 </div>
                 <ul className="max-h-56 overflow-y-auto py-1">
-                  {filtered.map((c) => (
+                  {countries === null && (
+                    <li className="px-3 py-3 text-sm text-ink-500">Loading countries…</li>
+                  )}
+                  {countries !== null && filtered.map((c) => (
                     <li key={c.code}>
                       <button
                         type="button"
@@ -390,7 +427,7 @@ export default function SignupForm() {
                       </button>
                     </li>
                   ))}
-                  {filtered.length === 0 && (
+                  {countries !== null && filtered.length === 0 && (
                     <li className="px-3 py-3 text-sm text-ink-500">
                       No country found for &ldquo;{search}&rdquo;
                     </li>

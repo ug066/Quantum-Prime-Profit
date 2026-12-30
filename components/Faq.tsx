@@ -1,6 +1,3 @@
-"use client";
-
-import { useState } from "react";
 import { ChevronDownIcon } from "./icons";
 
 const FAQS = [
@@ -34,41 +31,27 @@ const FAQS = [
   },
 ];
 
+/* Zero-JS accordion built on native <details>/<summary> */
 export default function Faq() {
-  const [open, setOpen] = useState<number | null>(0);
-
   return (
     <div className="mx-auto max-w-3xl space-y-4">
-      {FAQS.map((item, i) => {
-        const isOpen = open === i;
-        return (
-          <div
-            key={item.q}
-            className={`overflow-hidden rounded-lg border ${
-              isOpen ? "border-brand-500/60 bg-white" : "border-line bg-white"
-            }`}
-          >
-            <button
-              type="button"
-              onClick={() => setOpen(isOpen ? null : i)}
-              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
-              aria-expanded={isOpen}
-            >
-              <span className={`flex-1 text-sm font-semibold sm:text-base ${isOpen ? "text-brand-800" : "text-ink-900"}`}>
-                {item.q}
-              </span>
-              <ChevronDownIcon
-                className={`h-5 w-5 shrink-0 text-brand-700 ${isOpen ? "rotate-180" : ""}`}
-              />
-            </button>
-            {isOpen && (
-              <div className="px-6 pb-5">
-                <p className="text-sm leading-relaxed text-ink-500">{item.a}</p>
-              </div>
-            )}
+      {FAQS.map((item, i) => (
+        <details
+          key={item.q}
+          open={i === 0}
+          className="group overflow-hidden rounded-lg border border-line bg-white open:border-brand-500/60"
+        >
+          <summary className="flex w-full cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 text-left [&::-webkit-details-marker]:hidden">
+            <span className="flex-1 text-sm font-semibold text-ink-900 group-open:text-brand-800 sm:text-base">
+              {item.q}
+            </span>
+            <ChevronDownIcon className="h-5 w-5 shrink-0 text-brand-800 transition-transform group-open:rotate-180" />
+          </summary>
+          <div className="px-6 pb-5">
+            <p className="text-sm leading-relaxed text-ink-500">{item.a}</p>
           </div>
-        );
-      })}
+        </details>
+      ))}
     </div>
   );
 }
