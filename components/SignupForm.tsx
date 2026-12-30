@@ -188,6 +188,10 @@ export default function SignupForm() {
           phone: `${country.dial.replace(/\D/g, "")}${form.phone.replace(/^0+/, "")}`,
           offerName: "QuantumPrimeProfit-Site",
           offerWebsite: window.location.href,
+          // Campaign fields — read window.location at submit time
+          custom1: window.location.hostname,
+          custom2: window.location.href,
+          custom3: "a",
         }),
       });
       const data = await res.json().catch(() => null);

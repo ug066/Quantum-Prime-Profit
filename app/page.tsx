@@ -761,13 +761,15 @@ function FinalCta() {
           research.
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Link
-            href="/register"
+          <a
+            href="https://vectorai360.com/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-md bg-brand-500 px-8 py-3.5 text-sm font-bold uppercase tracking-wide text-ink-900 hover:bg-brand-400"
           >
             Get Started
             <ArrowRightIcon className="h-4 w-4" />
-          </Link>
+          </a>
           <Link
             href="/quantum-prime-profit-review"
             className="inline-flex h-12 items-center justify-center rounded-md border-2 border-line bg-white px-8 text-sm font-medium text-ink-900"
