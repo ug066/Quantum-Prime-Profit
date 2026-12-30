@@ -19,11 +19,24 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
+  // Clicking the logo or the Home link while already on "/" doesn't trigger a
+  // route change, so Next.js won't scroll — scroll to top manually.
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center" aria-label="Quantum Prime Profit — Home">
+        <Link
+          href="/"
+          onClick={() => {
+            if (pathname === "/") scrollToTop();
+          }}
+          className="flex items-center"
+          aria-label="Quantum Prime Profit — Home"
+        >
           <Image
             src="/logo-dark.webp"
             alt="Quantum Prime Profit logo"
@@ -42,6 +55,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
+                onClick={link.href === "/" && pathname === "/" ? scrollToTop : undefined}
                 className={`text-[13px] font-medium hover:text-brand-700 lg:text-sm ${
                   isActive ? "text-brand-700" : "text-ink-500"
                 }`}
@@ -74,7 +88,10 @@ export default function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  onClick={() => setMenuOpen(false)}
+                  onClick={() => {
+                    setMenuOpen(false);
+                    if (pathname === "/" && link.href === "/") scrollToTop();
+                  }}
                   className={`rounded-md px-3 py-2.5 text-sm font-medium hover:bg-mist hover:text-brand-600 ${
                     isActive ? "text-brand-700" : "text-ink-900"
                   }`}

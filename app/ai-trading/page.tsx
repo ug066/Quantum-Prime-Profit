@@ -34,7 +34,7 @@ export default function AiTradingPage() {
       {/* What is AI trading */}
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900">What Is AI Trading?</h2>
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">What Is AI Trading?</h2>
           <p className="mt-5 leading-relaxed text-ink-500">
             AI trading means using artificial intelligence to support the way you research
             and understand financial markets. Rather than manually working through every
@@ -58,7 +58,7 @@ export default function AiTradingPage() {
       <section className="bg-mist py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               How AI Trading Works
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -102,7 +102,7 @@ export default function AiTradingPage() {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               AI Trading Benefits
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -137,7 +137,7 @@ export default function AiTradingPage() {
       <section className="bg-mist py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               AI Trading Features
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -191,7 +191,7 @@ export default function AiTradingPage() {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               AI Trading Limitations
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -266,7 +266,7 @@ export default function AiTradingPage() {
       {/* Mini FAQ */}
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-center text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-center text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             AI Trading FAQs
           </h2>
           <div className="mt-10 space-y-4">
@@ -296,7 +296,7 @@ export default function AiTradingPage() {
       {/* CTA */}
       <section className="bg-mist px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Ready To Explore AI Trading?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">

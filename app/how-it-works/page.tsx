@@ -51,7 +51,7 @@ export default function HowItWorksPage() {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               Four Stages, From Data To Decision
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -97,7 +97,7 @@ export default function HowItWorksPage() {
       <section className="bg-mist py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               Your Step By Step Journey
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">
@@ -143,7 +143,7 @@ export default function HowItWorksPage() {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
               A Clear, Honest Experience
             </h2>
           </div>
@@ -178,7 +178,7 @@ export default function HowItWorksPage() {
       {/* CTA */}
       <section className="bg-mist px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             See The Process In Action
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">

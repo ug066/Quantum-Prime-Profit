@@ -103,7 +103,7 @@ export default function FeaturesPage() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-md bg-brand-500/10 text-brand-600">
                     <Icon className="h-6 w-6" />
                   </div>
-                  <h2 className="mt-5 text-3xl font-bold tracking-tight text-ink-900">
+                  <h2 className="mt-5 text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
                     {title}
                   </h2>
                   <p className="mt-4 leading-relaxed text-ink-500">{text}</p>
@@ -133,7 +133,7 @@ export default function FeaturesPage() {
       {/* CTA */}
       <section className="bg-mist px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Ready To Try These Tools?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">

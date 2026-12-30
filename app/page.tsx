@@ -28,7 +28,7 @@ function SectionHeading({
 }) {
   return (
     <div className="mx-auto max-w-2xl text-center">
-      <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
+      <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
       {sub && <p className="mt-4 leading-relaxed text-ink-500">{sub}</p>}
     </div>
   );
@@ -64,7 +64,7 @@ function Hero() {
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-500">
             AI-Powered Crypto Trading
           </p>
-          <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl xl:text-[3.4rem]">
+          <h1 className="mt-5 text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl xl:text-[3.4rem]">
             Trade Smarter.
             <br />
             Invest Confidently.
@@ -173,7 +173,7 @@ function WhatIsQpp() {
     <section className="bg-mist py-20 lg:py-28">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div>
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             What Is Quantum Prime Profit?
           </h2>
           <p className="mt-6 leading-relaxed text-ink-500">
@@ -456,7 +456,7 @@ function TopTraders() {
     <section className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section title — centered at the top */}
-        <h2 className="text-center text-3xl font-semibold leading-[40px] text-ink-500">
+        <h2 className="text-center text-2xl font-semibold leading-[30px] text-ink-500 sm:text-3xl sm:leading-[40px]">
           Try something new on
           <br />
           Quantum Prime Profit
@@ -465,7 +465,7 @@ function TopTraders() {
         {/* Follow text + trader rows + phone mock */}
         <div className="mt-10 grid gap-10 md:grid-cols-[1fr_auto] md:gap-2">
           <div className="text-center md:text-left">
-            <h3 className="text-4xl font-bold leading-[40px] text-ink-900">Follow</h3>
+            <h3 className="text-3xl font-bold leading-[36px] text-ink-900 sm:text-4xl sm:leading-[40px]">Follow</h3>
             <p className="mt-3 text-sm leading-[22px] text-ink-500">
               Tired of trading crypto 24/7? Follow top performers seamlessly and
               transparently — see their 7-day results and risk rating at a glance.
@@ -581,7 +581,7 @@ function TradeSection() {
 
         {/* Text — right */}
         <div className="text-center lg:text-left">
-          <h2 className="text-4xl font-bold leading-[40px] text-ink-900">Trade</h2>
+          <h2 className="text-3xl font-bold leading-[36px] text-ink-900 sm:text-4xl sm:leading-[40px]">Trade</h2>
           <p className="mt-3 text-sm leading-[22px] text-ink-500">
             AI knows what you really want to trade. We want to make trading easy again —
             live charts, BUY / SELL guidance, price alerts and portfolio tracking, all on
@@ -612,7 +612,7 @@ function EarnSection() {
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_auto] lg:px-8">
         {/* Text — left, first */}
         <div className="text-center lg:text-left">
-          <h2 className="text-4xl font-bold leading-[40px] text-ink-900">Earn</h2>
+          <h2 className="text-3xl font-bold leading-[36px] text-ink-900 sm:text-4xl sm:leading-[40px]">Earn</h2>
           <p className="mt-3 text-sm leading-[22px] text-ink-500">
             <strong className="font-semibold">Earn</strong> with AI trade signals.
             <br />
@@ -676,7 +676,7 @@ function CloserLook() {
         <div className="mt-9">
           <Link
             href="/quantum-prime-profit-review"
-            className="inline-flex h-12 items-center justify-center rounded-md border-2 border-ink-900 bg-ink-900 px-8 text-sm font-medium text-white"
+            className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-md border-2 border-ink-900 bg-ink-900 px-4 text-xs font-medium text-white sm:px-8 sm:text-sm"
           >
             Read The Quantum Prime Profit Review
           </Link>
@@ -691,7 +691,7 @@ function GlobalInvestors() {
     <section className="bg-white py-20 lg:py-28">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div className="text-center lg:text-left">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Built With Global Investors In Mind
           </h2>
           <p className="mt-5 leading-relaxed text-ink-500">
@@ -753,7 +753,7 @@ function FinalCta() {
   return (
     <section className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+        <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
           Ready To Explore AI Trading?
         </h2>
         <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">

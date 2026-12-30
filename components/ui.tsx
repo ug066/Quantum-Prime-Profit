@@ -26,7 +26,7 @@ export function PageHero({
         <p className="mt-6 text-xs font-bold uppercase tracking-[0.22em] text-brand-700">
           {eyebrow}
         </p>
-        <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        <h1 className="mx-auto mt-3 max-w-3xl text-3xl font-bold leading-tight tracking-tight text-ink-900 sm:text-5xl">
           {title}
         </h1>
         {sub && <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-ink-500">{sub}</p>}
@@ -48,7 +48,7 @@ export function SectionHeading({
   return (
     <div className="mx-auto max-w-2xl text-center">
       <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-700">{eyebrow}</p>
-      <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
+      <h2 className="mt-3 text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
       {sub && <p className="mt-4 leading-relaxed text-ink-500">{sub}</p>}
     </div>
   );
@@ -90,7 +90,7 @@ export function CtaStrip({
   return (
     <section className="px-4 pb-20 sm:px-6 lg:px-8 lg:pb-28">
       <div className="mx-auto max-w-5xl rounded-2xl border border-brand-500/50 bg-white px-6 py-14 text-center sm:px-12">
-        <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
+        <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
         <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">{text}</p>
         <Link
           href={primaryHref}

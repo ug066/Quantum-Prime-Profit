@@ -32,7 +32,7 @@ export default function ReviewPage() {
       {/* What is */}
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
             What Is Quantum Prime Profit?
           </h2>
           <p className="mt-5 leading-relaxed text-ink-500">
@@ -53,7 +53,7 @@ export default function ReviewPage() {
       <section className="bg-mist py-20 lg:py-28">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
               How Quantum Prime Profit Works
             </h2>
             <p className="mt-5 leading-relaxed text-ink-500">
@@ -95,7 +95,7 @@ export default function ReviewPage() {
       {/* Key features */}
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-center text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-center text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Key Features
           </h2>
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -145,7 +145,7 @@ export default function ReviewPage() {
       <section className="bg-mist py-20 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
               Who Is Quantum Prime Profit For?
             </h2>
             <p className="mt-5 leading-relaxed text-ink-500">
@@ -166,7 +166,7 @@ export default function ReviewPage() {
             </ul>
           </div>
           <div>
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">Benefits</h2>
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">Benefits</h2>
             <div className="mt-6 space-y-4">
               {[
                 {
@@ -204,7 +204,7 @@ export default function ReviewPage() {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
               Things To Consider
             </h2>
             <p className="mt-5 leading-relaxed text-ink-500">
@@ -225,7 +225,7 @@ export default function ReviewPage() {
             </ul>
           </div>
           <div className="rounded-lg border border-line bg-mist p-8">
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
               AI Trading And Risk
             </h2>
             <p className="mt-5 leading-relaxed text-ink-500">
@@ -240,7 +240,7 @@ export default function ReviewPage() {
             <div className="mt-8">
               <Link
                 href="/risk-disclaimer"
-                className="inline-flex h-12 items-center justify-center rounded-md border-2 border-ink-900 bg-ink-900 px-8 text-sm font-medium text-white"
+                className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-md border-2 border-ink-900 bg-ink-900 px-4 text-xs font-medium text-white sm:px-8 sm:text-sm"
               >
                 Read The Risk Disclaimer
               </Link>
@@ -293,7 +293,7 @@ export default function ReviewPage() {
       {/* FAQ */}
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-center text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-center text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Frequently Asked Questions
           </h2>
           <div className="mt-10 space-y-4">
@@ -327,7 +327,7 @@ export default function ReviewPage() {
       {/* CTA */}
       <section className="bg-mist px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Ready To See It For Yourself?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">

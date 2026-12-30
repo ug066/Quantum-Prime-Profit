@@ -26,7 +26,7 @@ export default function ContactPage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           {/* Left — bullets */}
           <div>
-            <h2 className="text-3xl font-bold tracking-tight text-ink-900">
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
               Create Your Free Account
             </h2>
             <p className="mt-4 leading-relaxed text-ink-500">

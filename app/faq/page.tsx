@@ -140,7 +140,7 @@ export default function FaqPage() {
       {/* Still have questions */}
       <section className="bg-mist px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Still Have Questions?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink-500">
