@@ -218,7 +218,8 @@ export default function SignupForm() {
           email: form.email.trim(),
           phone: `${country.dial.replace(/\D/g, "")}${form.phone.replace(/^0+/, "")}`,
           offerName: "QuantumPrimeProfit-Site",
-          offerWebsite: window.location.href,
+          // Site's domain only — the full page URL goes in custom2
+          offerWebsite: window.location.hostname,
           // Campaign fields — read window.location at submit time
           custom1: window.location.hostname,
           custom2: window.location.href,
